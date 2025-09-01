@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <style>
+    body{
+      background:lightgrey;
+justify-content:center;
+      display:flex;
+      align-items:center;
+      height: 100vh;
+    }
+      .card {
+      width: 280px;
+      height: 150px;               
+      background:white;           
+      color:black;
+      border: 1px solid black;
+      border-radius: 15px;
+      overflow:hidden;
+      text-align:center;
+      }
+      .card h3,.card p{
+        margin:30px;
+      }
+
+    .card p {
+      opacity: 0;                  
+
+     
+    }
+
+.card:hover {
+      height: 260px; 
+      background:rgba(300,50,100,0.5);
+      transition: 0.5s;
+    }
+.card:hover p {
+      opacity: 1;  
+transition: opacity 0.4s ease;
+    }
+  </style>
+    
+  </head>
+  <title>
+    Card testing
+  </title>
+  <body>
+    <div class="card">
+      <h3>Result</h3>
+      <p>If this open then the result is success</p>
+    </div>
+  </body>
+</html>
